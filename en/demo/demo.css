@@ -1,0 +1,68 @@
+:root{
+  --bg:#fafafa;--fg:#262626;--muted:#525252;--line:rgba(0,0,0,.12);
+  --card:#fff;--btn:#262626;--btn-fg:#fafafa;--radius:10px;
+  --font:Inter,ui-sans-serif,system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#121212;--fg:#f5f5f5;--muted:#c4c4c4;--line:rgba(255,255,255,.14);--card:#1a1a1a;--btn:#f5f5f5;--btn-fg:#262626}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.5 var(--font);background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.bar{background:#262626;color:#fafafa;font-size:14px;line-height:1.4}
+.bar .inner{width:min(68rem,calc(100% - 32px));margin:0 auto;padding:10px 0;display:flex;gap:16px;justify-content:space-between;align-items:center}
+.bar a{color:#fafafa}
+.wrap{width:min(68rem,calc(100% - 32px));margin:0 auto}
+.nav{height:64px;display:flex;align-items:center;gap:22px;border-bottom:1px solid var(--line)}
+.brand{font-weight:650;text-decoration:none;letter-spacing:-.02em}
+.links{display:flex;gap:18px;font-size:15px}
+.links a{text-decoration:none;white-space:nowrap}
+h1{font-size:clamp(32px,4vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:640;margin:28px 0 0;max-width:20ch}
+.lede{margin:12px 0 0;max-width:40rem}
+.note{color:var(--muted);max-width:40rem}
+.section{padding:28px 0}
+h2{font-size:22px;letter-spacing:-.02em;margin:0 0 12px}
+.row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(9rem,.7fr) auto;gap:18px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row h3{margin:0;font-size:18px}
+.zh{color:var(--muted);font-size:14px;margin:2px 0 0}
+.meta{color:var(--muted);margin:6px 0 0}
+.fact{font-size:15px}
+.fact b{display:block;font-size:22px;letter-spacing:-.03em;font-weight:640}
+.fact span{color:var(--muted);font-size:13px}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-fg);text-decoration:none;border:0;border-radius:var(--radius);padding:11px 14px;font:600 15px/1 var(--font);cursor:pointer;white-space:nowrap}
+.btn.sec{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.actions{display:flex;gap:8px;justify-content:flex-end}
+.machine{display:grid;grid-template-columns:9.5rem minmax(0,1fr) auto;gap:18px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.machine:last-child{border-bottom:1px solid var(--line)}
+.spec{font-size:34px;line-height:1;letter-spacing:-.04em;font-weight:640}
+.spec small{display:block;margin-top:6px;font-size:13px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.machine h3{margin:0;font-size:18px}
+.sheet{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(18rem,.8fr);gap:36px;align-items:start;padding:28px 0 48px}
+.facts{margin:0}
+.facts div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}
+form{display:grid;gap:12px;position:sticky;top:16px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+label.check{font-weight:400;grid-template-columns:18px minmax(0,1fr);align-items:start}
+label.check input{width:18px;height:18px;margin-top:2px}
+input,select,textarea{width:100%;font:16px/1.4 var(--font);color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px}
+textarea{min-height:88px;resize:vertical}
+.sent{margin:0;color:var(--muted)}
+.ask{margin:18px 0 0;padding:0;list-style:none;max-width:40rem}
+.ask li{padding:8px 0;border-top:1px solid var(--line)}
+.foot{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:18px 0 32px}
+.index h1{max-width:16ch}
+.pick{list-style:none;margin:8px 0 0;padding:0}
+.pick li{padding:18px 0;border-top:1px solid var(--line)}
+.pick h2{margin:0}
+.pick p{margin:6px 0 0;max-width:42rem}
+.pick .go{display:inline-block;margin-top:10px}
+@media(max-width:800px){
+  .row,.machine,.sheet{grid-template-columns:1fr}
+  .actions{justify-content:flex-start}
+  form{position:static}
+  .bar .inner{display:block}
+}

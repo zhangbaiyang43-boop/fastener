@@ -1,0 +1,131 @@
+/* English directory. Same neutral tokens as the Chinese site. Inter is already self-hosted. */
+:root{
+  --bg:#fafafa;
+  --fg:#262626;
+  --muted:#525252;
+  --line:rgba(0,0,0,.12);
+  --card:#fff;
+  --btn:#262626;
+  --btn-fg:#fafafa;
+  --danger:#b91c1c;
+  --radius:10px;
+  --font:Inter,ui-sans-serif,system-ui,sans-serif;
+  --max:68rem;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#121212;
+    --fg:#f5f5f5;
+    --muted:#c4c4c4;
+    --line:rgba(255,255,255,.14);
+    --card:#1a1a1a;
+    --btn:#f5f5f5;
+    --btn-fg:#262626;
+    --danger:#f87171;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font:17px/1.55 var(--font);
+  background:var(--bg);
+  color:var(--fg);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+a:hover{text-decoration-thickness:2px}
+.skip{
+  position:absolute;left:12px;top:-40px;background:var(--btn);color:var(--btn-fg);
+  padding:8px 12px;z-index:2;
+}
+.skip:focus{top:12px}
+.wrap{width:min(var(--max),calc(100% - 32px));margin:0 auto}
+.nav{
+  height:64px;display:flex;align-items:center;gap:22px;
+  border-bottom:1px solid var(--line);
+}
+.nav .brand{font-weight:650;text-decoration:none;letter-spacing:-.02em}
+.nav .links{display:flex;gap:18px;align-items:center;min-width:0;overflow-x:auto}
+.nav .links a{text-decoration:none;white-space:nowrap;font-size:15px}
+.nav .links a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
+.nav .zh{margin-left:auto;font-size:15px;text-decoration:none;white-space:nowrap}
+.hero{padding:40px 0 8px}
+h1{font-size:clamp(32px,4vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:640;margin:0;max-width:24ch}
+.lede{margin:14px 0 0;max-width:42rem;font-size:18px}
+.actions{display:flex;gap:16px;align-items:center;margin-top:22px}
+.btn{
+  display:inline-block;background:var(--btn);color:var(--btn-fg);text-decoration:none;
+  border:0;border-radius:var(--radius);padding:12px 16px;font:600 16px/1 var(--font);cursor:pointer;
+}
+.btn:hover{opacity:.92}
+.btn:active{transform:translateY(1px)}
+.btn.sec{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.ask{list-style:none;margin:18px 0 0;padding:0;max-width:40rem}
+.ask li{padding:8px 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(10rem,.9fr) auto;gap:18px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row h3{margin:0;font-size:18px}
+.row h3 a{text-decoration:none}
+.zh{color:var(--muted);font-size:14px;margin:2px 0 0}
+.fact{margin:0;font-size:15px}
+.fact b{display:block;font-weight:640}
+.fact span{color:var(--muted);font-size:14px}
+.actions{display:flex;gap:8px;justify-content:flex-end}
+.sheet{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(18rem,.85fr);gap:36px;align-items:start;padding:28px 0 48px}
+.sheet form.quote{position:sticky;top:16px;max-width:none}
+.facts{margin:0}
+.facts div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.facts dt{color:var(--muted);margin:0}
+.facts dd{margin:0}
+.facts .wide{grid-template-columns:1fr}
+.facts .wide dt{color:var(--fg);font-weight:630}
+.section{padding:36px 0}
+h2{font-size:26px;line-height:1.2;letter-spacing:-.02em;margin:0 0 12px}
+.cat-list{list-style:none;margin:0;padding:0}
+.cat-list li{padding:18px 0;border-top:1px solid var(--line)}
+.cat-list li:last-child{border-bottom:1px solid var(--line)}
+.cat-list a{font-weight:630;font-size:20px;text-underline-offset:3px}
+.cat-list p{margin:6px 0 0;color:var(--muted);max-width:46rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0;padding:0;list-style:none}
+.steps h3{margin:0 0 6px;font-size:18px}
+.steps p{margin:0;color:var(--muted)}
+.prose{max-width:42rem}
+.prose p{margin:0 0 14px}
+.makers{list-style:none;margin:0;padding:0}
+.makers li{padding:16px 0;border-top:1px solid var(--line)}
+.makers a{font-weight:630;font-size:18px}
+.makers .meta,.note{color:var(--muted);margin:4px 0 0}
+.faq{max-width:42rem}
+.faq dt{font-weight:630;margin-top:16px}
+.faq dd{margin:4px 0 0}
+.maker-head p{max-width:42rem}
+.products{list-style:none;margin:0;padding:0}
+.products li{padding:12px 0;border-top:1px solid var(--line)}
+.products strong{display:block}
+.products span{color:var(--muted)}
+form.quote{max-width:36rem;display:grid;gap:14px}
+.field{display:grid;gap:6px}
+label{font-weight:600;font-size:15px}
+.help{color:var(--muted);font-size:14px;font-weight:400}
+input,select,textarea{
+  width:100%;font:16px/1.4 var(--font);color:var(--fg);background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;
+}
+textarea{min-height:120px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:18px;height:18px;margin-top:3px}
+.form-error{color:var(--danger);margin:0}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.foot{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:14px}
+.foot a{color:var(--fg)}
+.foot nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+@media(max-width:800px){
+  .steps{grid-template-columns:1fr;gap:16px}
+  .hero{padding-top:28px}
+  h1{max-width:none}
+  .row,.sheet{grid-template-columns:1fr}
+  .actions{justify-content:flex-start}
+  .sheet form.quote{position:static}
+}

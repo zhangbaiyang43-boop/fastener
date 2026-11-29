@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cold heading machines, stated sizes</title>
+<link rel="stylesheet" href="/fonts/inter.css">
+<link rel="stylesheet" href="/en/demo/demo.css">
+</head>
+<body>
+<div class="bar"><div class="inner"><span>方案 B · 机型规格 · 对照稿，提交不会发出</span><a href="/en/demo/">三种方案</a></div></div>
+<header class="nav wrap"><a class="brand" href="/en/demo/b-machines.html">Fastener Machinery</a><nav class="links"><a href="/en/demo/b-machines.html" aria-current="page">Cold heading</a><span>Thread rolling</span><span>Sorting</span></nav></header>
+<main class="wrap">
+<h1>Cold heading machines with a stated size</h1>
+<p class="lede">Compare the machine first. The factory name is the source of the figure, not a rank.</p>
+<p class="note">Figures are copied from the factory's own pages. This site has not measured them. Blank sizes stay blank.</p>
+<section class="section" aria-label="Machines">
+<article class="machine">
+<p class="spec">8 mm<small>stated cut-off</small></p>
+<div>
+<h3>3-die 6-blow header</h3>
+<p class="meta">Model 3615. Yangjiang Yiwen Machinery Co., Ltd. Yangjiang, Guangdong, China. Not verified.</p>
+</div>
+<a class="btn" href="#quote">Request a quote</a>
+</article>
+<article class="machine">
+<p class="spec">14 mm<small>stated cut-off</small></p>
+<div>
+<h3>4-die 8-blow cold header</h3>
+<p class="meta">Model 3625. Yangjiang Yiwen Machinery Co., Ltd. The factory page also lists high-speed thread rollers, without a size.</p>
+</div>
+<a class="btn" href="#quote">Request a quote</a>
+</article>
+<article class="machine">
+<p class="spec">None<small>cut-off not stated</small></p>
+<div>
+<h3>SJBF, SJBP, SJNF series</h3>
+<p class="meta">Multi-station cold forming machines. SIJIN INTELLIGENT FORMING MACHINERY CO., LTD. Ningbo, Zhejiang, China. Not verified.</p>
+</div>
+<a class="btn" href="#quote">Request a quote</a>
+</article>
+</section>
+<section class="section" id="quote">
+<h2>Request a quote</h2>
+<form>
+<label>Machine
+<select name="machine">
+<option>3-die 6-blow, 8 mm, Yiwen</option>
+<option>4-die 8-blow, 14 mm, Yiwen</option>
+<option>Sijin series, size not stated</option>
+</select>
+</label>
+<label>Work email <input type="email" name="email" autocomplete="email"></label>
+<label>Part <input name="product"></label>
+<button class="btn" type="submit">Request a quote</button>
+<p class="sent" hidden>Demo only. Nothing was sent.</p>
+</form>
+</section>
+<footer class="foot"><div class="wrap">We reply in English within one business day. The factory does not receive your email first.</div></footer>
+</main>
+<script>
+document.querySelector('form').addEventListener('submit',function(e){e.preventDefault();this.querySelector('.sent').hidden=false;});
+</script>
+</body>
+</html>

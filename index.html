@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<meta name="description" content="紧固件设备厂家一站查找：冷镦机、搓丝机、热处理线、检测分选、包装设备。设备厂免费入驻。">
+<title>紧固件设备通 - 设备厂家</title>
+<link rel="stylesheet" href="fonts/inter.css">
+<style>
+/* coss ui tokens: https://coss.com/ui — neutral, radius 0.625rem, inset highlight */
+:root{
+  --background:#fafafa;--foreground:#262626;--card:#fff;--card-foreground:#262626;
+  --popover:#fff;--popover-foreground:#262626;
+  --primary:#262626;--primary-foreground:#fafafa;
+  --secondary:rgba(0,0,0,.04);--secondary-foreground:#262626;
+  --muted:rgba(0,0,0,.04);
+  --muted-foreground:color-mix(in srgb,#737373 90%,#000);
+  --accent:rgba(0,0,0,.04);--accent-foreground:#262626;
+  --destructive:#ef4444;--destructive-foreground:#b91c1c;
+  --info:#3b82f6;--info-foreground:#1d4ed8;
+  --success:#10b981;--success-foreground:#047857;
+  --warning:#f59e0b;--warning-foreground:#b45309;
+  --border:rgba(0,0,0,.08);--input:rgba(0,0,0,.10);--ring:#a3a3a3;
+  --wx:#07c160;
+  --radius:10px;--radius-sm:6px;--radius-md:8px;--radius-lg:10px;--radius-xl:14px;--radius-2xl:18px;
+  --shadow-xs:0 1px 2px rgba(0,0,0,.05);
+  --inset:inset 0 1px 0 rgba(0,0,0,.04);
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --font:Inter,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",ui-sans-serif,system-ui,sans-serif;
+  --bg:var(--background);--tx:var(--foreground);--mu:var(--muted-foreground);--sep:var(--border);
+  --pri:var(--primary);--pri-soft:var(--accent);--ok:var(--success-foreground);
+  --ok-soft:color-mix(in srgb,var(--success) 12%,transparent);
+  --glass:color-mix(in srgb,var(--background) 88%,transparent);
+  --shadow:var(--shadow-xs);--r:var(--radius-2xl);
+}
+@media(prefers-color-scheme:dark){:root{
+  --background:color-mix(in srgb,#0a0a0a 95%,#fff);
+  --foreground:#f5f5f5;--card:color-mix(in srgb,var(--background) 98%,#fff);--card-foreground:#f5f5f5;
+  --popover:var(--card);--popover-foreground:#f5f5f5;
+  --primary:#f5f5f5;--primary-foreground:#262626;
+  --secondary:rgba(255,255,255,.04);--secondary-foreground:#f5f5f5;
+  --muted:rgba(255,255,255,.04);
+  --muted-foreground:color-mix(in srgb,#737373 90%,#fff);
+  --accent:rgba(255,255,255,.04);--accent-foreground:#f5f5f5;
+  --destructive:color-mix(in srgb,#ef4444 90%,#fff);--destructive-foreground:#f87171;
+  --info:#3b82f6;--info-foreground:#60a5fa;
+  --success:#10b981;--success-foreground:#34d399;
+  --warning:#f59e0b;--warning-foreground:#fbbf24;
+  --border:rgba(255,255,255,.06);--input:rgba(255,255,255,.08);--ring:#737373;
+  --inset:inset 0 -1px 0 rgba(255,255,255,.06);
+  --ok-soft:color-mix(in srgb,var(--success) 16%,transparent);
+  --glass:color-mix(in srgb,var(--background) 88%,transparent);
+}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;position:relative;font:16px/1.5 var(--font);
+  background:var(--background);color:var(--foreground);-webkit-font-smoothing:antialiased;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--ring);outline-offset:1px}
+button{font-family:inherit}
+.wrap{max-width:640px;margin:auto;padding:0 16px}
+.mu{color:var(--muted-foreground);font-size:13px}.cap{color:var(--muted-foreground);font-size:12px}
+.lead{font-size:14px;color:var(--muted-foreground);margin:8px 0 0}
+.sec{font-size:15px;font-weight:600;letter-spacing:-.01em;margin:0}
+.title{font-size:22px;line-height:1.2;font-weight:600;letter-spacing:-.02em;margin:4px 0 16px}
+
+/* 顶部：品牌 + 吸顶的搜索/分类/筛选 */
+.top1{display:flex;align-items:center;gap:8px;padding:14px 0 8px}
+.brand{font-size:15px;font-weight:600;letter-spacing:-.02em;white-space:nowrap;flex:none}
+.top1 .sbar{height:32px;padding:0 8px;gap:6px}
+.top1 .sbar svg{width:16px;height:16px;opacity:.8}
+.top1 .sbar input{font-size:16px}
+.btn.xs{height:32px;padding:0 10px;font-size:13px;flex:none;border-radius:8px}
+.btn.xs::before{border-radius:7px}
+.stick{position:sticky;top:0;z-index:5;margin:0 -16px;padding:6px 16px 8px;
+  background:var(--glass);-webkit-backdrop-filter:saturate(140%) blur(12px);backdrop-filter:saturate(140%) blur(12px)}
+.srow{display:flex;gap:8px;align-items:center}
+.sbar{position:relative;flex:1;min-width:0;display:flex;align-items:center;gap:8px;height:34px;padding:0 10px;border-radius:var(--radius-lg);border:1px solid var(--input);background:var(--card);color:var(--muted-foreground);box-shadow:var(--shadow-xs),var(--inset)}
+.sbar:focus-within{border-color:var(--ring);box-shadow:0 0 0 3px color-mix(in srgb,var(--ring) 24%,transparent)}
+.sbar input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:16px/1.2 var(--font);color:var(--foreground)}
+.sbar input::placeholder{color:color-mix(in srgb,var(--muted-foreground) 72%,transparent)}
+.sbar button{border:0;background:none;color:var(--muted-foreground);padding:0;display:none;cursor:pointer}
+.sbar.has button{display:flex}
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:28px;padding:0 10px;display:flex;align-items:center;gap:5px;border-radius:8px;background:var(--card);border:1px solid var(--input);color:var(--foreground);font-size:13px;font-weight:500;cursor:pointer;box-shadow:var(--shadow-xs)}
+.chip .n{font-size:12px;color:var(--muted-foreground)}
+.chip.on{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}
+.filters{display:flex;gap:8px;align-items:center;padding:2px 0 6px;overflow-x:auto;scrollbar-width:none}
+.fcount{margin-left:auto;flex:none;font-size:12px;color:var(--muted-foreground);white-space:nowrap;padding-left:6px}
+.fcount a{color:var(--foreground);font-weight:500;cursor:pointer}
+.filters::-webkit-scrollbar{display:none}
+.filters .chip{height:28px;font-size:13px;padding:0 10px}
+.filters .chip.on{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}
+.sel{flex:none;position:relative}
+select{-webkit-appearance:none;appearance:none;font:inherit;color:inherit;background:transparent;border:0;outline:0;padding:0;margin:0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23737373' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 2px center;width:100%}
+.sel select{height:32px;padding:0 28px 0 12px;font-size:13px;border-radius:var(--radius-lg);border:1px solid var(--input);background-color:var(--card);background-position:right 11px center;box-shadow:var(--shadow-xs)}
+.count{display:flex;justify-content:space-between;align-items:center;margin:2px 2px 8px;font-size:12px;color:var(--muted-foreground)}
+.count a{color:var(--foreground);font-weight:500;cursor:pointer}
+/* 方案 B：单行下拉筛选条（美团式） */
+.fbar{display:flex;align-items:stretch;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--card);overflow:hidden;box-shadow:var(--shadow-xs)}
+.ft{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;height:36px;border:0;background:none;color:var(--muted-foreground);font-size:13px;font-weight:500;cursor:pointer}
+.ft + .ft{border-left:1px solid var(--border)}
+.ft span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:8em}
+.ft svg{width:14px;height:14px;flex:none;opacity:.8;transition:transform .2s var(--ease)}
+.ft.on,.ft.open{color:var(--foreground);background:var(--accent)}
+.ft.open svg{transform:rotate(180deg)}
+.ddbg{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(0,0,0,.32);display:none}
+.ddbg.show{display:block;animation:fade .2s}
+.dd{max-width:640px;margin:8px auto 0;background:var(--popover);border:1px solid var(--border);border-radius:var(--radius-xl);padding:8px;max-height:62vh;overflow:auto;box-shadow:0 12px 32px rgba(0,0,0,.08);animation:drop .22s var(--ease)}
+@keyframes drop{from{transform:translateY(-8px);opacity:0}}
+.dgrid2{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:8px 10px;border-radius:8px;background:transparent;font-size:14px;cursor:pointer;border:1px solid transparent}
+.opt:hover{background:var(--accent)}
+.opt.on{background:var(--accent);color:var(--foreground);font-weight:600}
+.opt .n{font-size:12px;color:var(--muted-foreground);font-weight:400}
+.swrow{display:flex;justify-content:space-between;align-items:center;gap:12px;background:transparent;border-radius:8px;padding:10px 10px;margin-bottom:4px;font-size:14px;font-weight:500}
+.swi{-webkit-appearance:none;appearance:none;width:38px;height:22px;border-radius:99px;background:var(--input);position:relative;transition:background .2s;flex:none;cursor:pointer;margin:0;padding:1px}
+.swi::after{content:"";position:absolute;left:1px;top:1px;width:20px;height:20px;border-radius:50%;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.16);transition:transform .15s var(--ease)}
+.swi:checked{background:var(--primary)}.swi:checked::after{transform:translateX(16px)}
+
+/* 按钮：coss default / outline / sm */
+.btn{position:relative;display:inline-flex;justify-content:center;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:var(--radius-lg);border:1px solid var(--primary);
+  background:var(--primary);color:var(--primary-foreground);font:500 15px/1 var(--font);cursor:pointer;
+  box-shadow:0 1px 2px color-mix(in srgb,var(--primary) 24%,transparent),inset 0 1px 0 rgba(255,255,255,.16);
+  transition:background .15s var(--ease),box-shadow .15s}
+.btn::before{content:"";pointer-events:none;position:absolute;inset:0;border-radius:9px}
+.btn:hover{background:color-mix(in srgb,var(--primary) 90%,transparent)}
+.btn:active{box-shadow:inset 0 1px 0 rgba(0,0,0,.08)}
+.btn.block{display:flex;width:100%;height:40px}
+.btn.sec2{border-color:var(--input);background:var(--popover);color:var(--foreground);box-shadow:var(--shadow-xs),var(--inset)}
+.btn.sec2:hover{background:color-mix(in srgb,var(--foreground) 4%,var(--popover))}
+.btn.wx{border-color:#06ae56;background:var(--wx);color:#fff;box-shadow:0 1px 2px rgba(7,193,96,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn.wx:hover{background:#06b358}
+.btn.sm{height:32px;padding:0 12px;font-size:13px;flex:none}
+.link{color:var(--foreground);font-weight:500;font-size:14px;display:inline-flex;align-items:center;gap:2px;padding:8px 4px;background:none;border:0;cursor:pointer}
+.ib{width:32px;height:32px;border:1px solid transparent;background:none;color:var(--foreground);display:flex;align-items:center;justify-content:center;border-radius:8px;cursor:pointer}
+.ib:hover{background:var(--accent)}
+.ib svg{width:18px;height:18px;opacity:.8}
+
+/* 卡片：rounded-2xl + border + inset highlight */
+.card{position:relative;display:block;background:var(--card);color:var(--card-foreground);border:1px solid var(--border);border-radius:var(--radius-2xl);padding:16px;margin-bottom:10px;box-shadow:var(--shadow-xs)}
+.card::before{content:"";pointer-events:none;position:absolute;inset:0;border-radius:17px;box-shadow:var(--inset)}
+.card.tap{cursor:pointer}.card.tap:hover{background:color-mix(in srgb,var(--foreground) 2%,var(--card))}
+.card.tap:active{background:var(--accent)}
+.card h3{margin:0;font-size:15px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
+.tag{display:inline-flex;align-items:center;height:22px;font-size:12px;font-weight:500;padding:0 6px;border-radius:4px;border:1px solid var(--input);background:var(--background);color:var(--foreground);margin:0 6px 6px 0}
+.tag.ok{border-color:transparent;background:var(--ok-soft);color:var(--ok)}
+.row>.tag{flex:none;white-space:nowrap;margin:0}
+.row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.empty{text-align:center;padding:48px 0;color:var(--muted-foreground);font-size:14px}
+.pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:8px 0 2px}
+.pg{min-width:32px;height:32px;padding:0 10px;border-radius:8px;border:1px solid var(--input);background:var(--card);color:var(--foreground);font:500 13px/1 var(--font);cursor:pointer;box-shadow:var(--shadow-xs)}
+.pg:hover{background:var(--accent)}
+.pg.on{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}
+.pg:disabled{opacity:.4;cursor:default}
+.pg:disabled:hover{background:var(--card)}
+.cta{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-2xl);padding:16px;text-align:left;margin:16px 0 0;box-shadow:var(--shadow-xs)}
+.cta::before{content:"";pointer-events:none;position:absolute;inset:0;border-radius:17px;box-shadow:var(--inset)}
+.cta h3{margin:0 0 4px;font-size:15px;font-weight:600}
+footer{text-align:center;color:var(--muted-foreground);font-size:12px;padding:20px 16px 0}
+footer a{color:var(--foreground);font-weight:500}
+
+/* 弹层（详情 / 入驻 / 分享）：整个产品只有一个页面 */
+.ov{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.4);display:none;align-items:flex-end;justify-content:center}
+.ov.show{display:flex;animation:fade .2s}
+.sheet-full{width:100%;max-width:640px;height:94vh;height:94dvh;background:var(--background);border:1px solid var(--border);border-bottom:0;border-radius:18px 18px 0 0;display:flex;flex-direction:column;animation:up .32s var(--ease);overflow:hidden;box-shadow:0 -12px 40px rgba(0,0,0,.12)}
+.grab{width:36px;height:4px;border-radius:99px;background:var(--border);margin:8px auto 0;flex:none}
+.stop{display:flex;align-items:center;justify-content:space-between;padding:0 8px;height:44px;flex:none}
+.stop .st{font-weight:600;font-size:14px;letter-spacing:-.01em}
+.sbody{flex:1;overflow:auto;padding:4px 16px 24px;-webkit-overflow-scrolling:touch}
+.sact{flex:none;display:flex;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--background);border-top:1px solid var(--border)}
+.sact .btn{flex:1;height:36px;padding:0 12px;font-size:14px}
+@keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(100%)}}
+
+/* 展厅详情 */
+.sh{padding:4px 2px 12px}
+.sh h1{font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.02em;margin:8px 0}
+.stats{display:grid;position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-2xl);box-shadow:var(--shadow-xs);margin:8px 0;overflow:hidden}
+.stats div{text-align:center;padding:14px 4px;border-left:1px solid var(--border)}
+.stats div:first-child{border:0}
+.stats b{display:block;font-size:18px;font-weight:600;color:var(--foreground);letter-spacing:-.02em}
+.stats span{font-size:12px;color:var(--muted-foreground)}
+.sech{display:flex;justify-content:space-between;align-items:center;margin:20px 0 8px}
+.sech .sec{font-size:14px}
+.src{height:22px;padding:0 6px;border-radius:4px;font-size:12px;font-weight:500;color:var(--muted-foreground);background:var(--muted);display:inline-flex;align-items:center;white-space:nowrap}
+.src::before{content:none}
+.src.p{color:var(--success-foreground);background:var(--ok-soft)}
+.dl{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;font-size:14px;margin:0}
+.dl dt{color:var(--mu)}.dl dd{margin:0}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border-radius:10px;overflow:hidden;border:1px solid var(--border)}
+.dgrid>div{background:var(--background);padding:10px 12px}
+.dgrid span{display:block;font-size:12px;color:var(--muted-foreground)}
+.dgrid b{display:block;margin-top:2px;font-size:13px;line-height:1.4;font-weight:500}
+.vid{position:relative;border-radius:var(--radius-2xl);overflow:hidden;border:1px solid var(--border);background:#171717;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;color:#fafafa}
+.vid video{width:100%;height:100%;object-fit:cover;background:#000}
+.play{width:44px;height:44px;border-radius:10px;background:#fafafa;position:relative;box-shadow:var(--shadow-xs)}
+.play::after{content:"";position:absolute;left:18px;top:14px;border-left:13px solid #262626;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.vid .vt{position:absolute;left:14px;bottom:12px;font-size:14px;font-weight:600}
+.vid .vd{position:absolute;right:14px;bottom:12px;font-size:12px;opacity:.85}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--muted);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.prod{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--sep)}
+.prod:first-of-type{border-top:0;padding-top:4px}.prod:last-child{padding-bottom:0}
+.erow,.crow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--sep)}
+.erow:first-of-type,.crow:first-of-type{border-top:0;padding-top:0}.erow:last-child,.crow:last-child{padding-bottom:0}
+.crow a.v{color:var(--foreground);font-weight:600;font-size:14px}
+
+/* 分享海报 */
+.poster{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-2xl);padding:16px;box-shadow:var(--shadow-xs);position:relative;overflow:hidden}
+.poster::before{content:"";position:absolute;inset:0;height:auto;background:none;pointer-events:none;border-radius:17px;box-shadow:var(--inset)}
+.poster .pb{font-size:12px;color:var(--muted-foreground);font-weight:500;margin-bottom:8px}
+.poster h2{font-size:18px;line-height:1.3;margin:0 0 8px;letter-spacing:-.02em;font-weight:600}
+.poster .pi{color:var(--mu);margin:10px 0 12px;font-size:15px}
+.poster .pl div{padding:5px 0;font-size:15px}
+.poster .pq{display:flex;gap:16px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px dashed var(--sep)}
+.qr{background:#fff;padding:8px;border-radius:12px;width:120px;height:120px;flex:none}
+.qr img,.qr canvas{width:104px!important;height:104px!important;display:block}
+#stx{width:100%;border:1px solid var(--input);background:var(--background);border-radius:var(--radius-lg);padding:10px 12px;font:14px/1.6 var(--font);color:inherit;resize:none;margin-bottom:12px;outline:0;box-shadow:var(--inset)}
+#stx:focus{border-color:var(--ring);box-shadow:0 0 0 3px color-mix(in srgb,var(--ring) 24%,transparent)}
+
+/* 入驻表单：iOS 分组列表 */
+.gh{font-size:13px;font-weight:500;color:var(--foreground);margin:18px 2px 8px}
+.group{background:transparent;border:0;box-shadow:none;display:flex;flex-direction:column;gap:12px}
+.field{padding:0;border:0;background:transparent}
+.field:focus-within{background:transparent}
+.field label{display:block;font-size:13px;font-weight:500;color:var(--foreground);margin-bottom:6px}
+.field label i{color:var(--destructive);font-style:normal}
+.field input,.field textarea,.field select{width:100%;border:1px solid var(--input);background:var(--card);border-radius:var(--radius-lg);padding:8px 12px;min-height:36px;font:16px/1.4 var(--font);color:var(--foreground);box-shadow:var(--shadow-xs),var(--inset);outline:0}
+.field textarea{resize:vertical}
+.field select{padding-right:32px;background-color:var(--card);background-position:right 12px center}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--ring);box-shadow:0 0 0 3px color-mix(in srgb,var(--ring) 24%,transparent)}
+.field ::placeholder{color:color-mix(in srgb,var(--muted-foreground) 72%,transparent)}
+details.more{margin-top:12px}
+details.more summary{list-style:none;color:var(--foreground);font-weight:500;font-size:14px;padding:8px 2px;cursor:pointer;display:flex;justify-content:space-between}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"＋"}details.more[open] summary::after{content:"－"}
+details.more .group{margin-top:4px}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin:18px 4px 0;color:var(--mu)}
+.agree input{width:16px;height:16px;accent-color:var(--primary);flex:none;margin-top:2px}
+.submit{margin-top:16px}
+.ok-box{text-align:center;padding:40px 8px 0}
+.ok-box h1{font-size:22px;margin:16px 0 8px;letter-spacing:-.02em;font-weight:600}
+.check{width:88px;height:88px;stroke:var(--ok);stroke-width:3}
+.check circle{stroke-dasharray:252;stroke-dashoffset:252;animation:dash .6s var(--ease) forwards}
+.check path{stroke-dasharray:50;stroke-dashoffset:50;animation:dash .4s .35s var(--ease) forwards}
+@keyframes dash{to{stroke-dashoffset:0}}
+
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,8px);opacity:0;pointer-events:none;
+  background:var(--popover);color:var(--foreground);border:1px solid var(--border);box-shadow:0 8px 24px rgba(0,0,0,.08);padding:10px 14px;border-radius:var(--radius-lg);z-index:40;max-width:88%;text-align:center;font-size:13px;font-weight:500;transition:all .25s var(--ease)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-color-scheme:dark){
+  .btn.sec2{background:color-mix(in srgb,var(--input) 32%,transparent)}
+  .swi::after{background:var(--background)}
+  .tag{background:color-mix(in srgb,var(--input) 32%,transparent)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top1"><b class="brand">紧固件设备通</b>
+    <label class="sbar" id="sbar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜厂家、设备" aria-label="搜索" autocomplete="off">
+      <button type="button" id="qx" aria-label="清除"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg></button></label>
+    <button class="btn xs" onclick="openOv('join')">免费入驻</button>
+  </div>
+  <div class="stick" id="stick"></div>
+  <div class="count" id="count"></div>
+  <div id="sl"></div>
+  <div class="cta"><h3>您是设备厂家？</h3><p class="mu" style="margin:0 0 20px">免费入驻，让紧固件厂找到您。</p>
+    <button class="btn block" onclick="openOv('join')">免费入驻</button></div>
+  <footer>厂家信息由厂家提供，平台不担保交易</footer>
+</main>
+<div class="ov" id="ov" onclick="if(event.target===this)closeOv()"></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="ddbg" id="ddbg"></div>
+
+<script src="vendor/qrcode.min.js"></script>
+<script>
+/* 运营微信和正式网址由服务器填入。本地预览留空。 */
+const CONFIG={
+  WECHAT:'OPS_WECHAT',
+  SITE:'紧固件设备通',
+  SITE_URL:'OPS_SITE_URL'
+};
+const CATS=[
+  ['冷镦/成型设备','冷镦机、打头机','🔨'],
+  ['搓丝/滚丝设备','搓丝机、滚丝机','🌀'],
+  ['热处理线','网带炉、淬回火线','🔥'],
+  ['表面处理线','电镀、达克罗','🧪'],
+  ['检测分选设备','视觉、光学筛选','👁️'],
+  ['包装计数设备','称重、装盒装袋','📦'],
+  ['送料/上下料自动化','振动盘、机械手','🤖'],
+  ['二次加工设备','钻孔、开槽、组合','⚙️']
+];
+const ICON=Object.fromEntries(CATS.map(c=>[c[0],c[2]]));
+const NOW=2026;
+const LIVE=/^https?:$/.test(location.protocol);
+const OPS=LIVE&&/(?:[?&])src=ops(?:&|$)/.test(location.search);
+const VID_KEY='ft_vid';
+const STEP_NAMES={
+  home:'首页',filter:'筛选',hall:'展厅',hall_delivery:'交付与售后',hall_video:'视频',
+  hall_product:'产品',hall_case:'案例',hall_expo:'参展',hall_contact:'联系方式',
+  share:'分享',join:'入驻表单',join_success:'提交成功'
+};
+const LVN={1:'✓ 工商核验',2:'✓ 实地认证'};
+const badge=s=>s.lv?`<span class="tag ok">${LVN[s.lv]}</span>`:'';
+const staffRange=n=>n<20?'20人以下':n<50?'20-49人':n<100?'50-99人':'100人以上';
+
+const DB={suppliers:[],failed:false};
+let booted=false;
+let memVid='';
+let hallSync=null;
+const queue=[];
+let flushTimer=0;
+
+function normSupplier(s){
+  if(!s||typeof s!=='object')return null;
+  const id=Number(s.id);
+  if(!Number.isFinite(id))return null;
+  const prods=(Array.isArray(s.prods)?s.prods:[]).map(p=>{
+    if(Array.isArray(p))return {name:String(p[0]||''),spec:String(p[1]||'')};
+    return {name:String((p&&p.name)||''),spec:String((p&&p.spec)||'')};
+  }).filter(p=>p.name);
+  const cases=(Array.isArray(s.cases)?s.cases:[]).map(c=>{
+    if(typeof c==='string')return {t:c,yrs:'',cb:false};
+    return {t:String((c&&c.t)||''),yrs:c&&c.yrs!=null?c.yrs:'',cb:!!(c&&c.cb)};
+  }).filter(c=>c.t);
+  const expo=(Array.isArray(s.expo)?s.expo:[]).map(x=>{
+    const year=Number(x&&x.year);
+    return {name:String((x&&x.name)||''),year:Number.isFinite(year)?year:'',booth:String((x&&x.booth)||'')};
+  }).filter(x=>x.name);
+  const url=s.video&&s.video.url?String(s.video.url).trim():'';
+  const video=url?{title:String(s.video.title||''),dur:String(s.video.dur||''),url}:null;
+  const person=s.contact?String(s.contact.person||''):'';
+  const phone=s.contact?String(s.contact.phone||''):'';
+  const wechat=s.contact?String(s.contact.wechat||''):'';
+  const contact=(person||phone||wechat)?{person,phone,wechat}:null;
+  const src=s.dl&&typeof s.dl==='object'?s.dl:{};
+  const dl={
+    lead:String(src.lead||''),warranty:String(src.warranty||''),resp:String(src.resp||''),
+    trial:String(src.trial||''),pay:String(src.pay||''),install:String(src.install||'')
+  };
+  return {
+    id,name:String(s.name||''),area:String(s.area||''),
+    cats:Array.isArray(s.cats)?s.cats.map(String):[],
+    years:Number(s.years)||0,staff:Number(s.staff)||0,lv:Number(s.lv)||0,
+    vat:String(s.vat||''),intro:String(s.intro||''),dl,
+    ser:Array.isArray(s.ser)?s.ser.map(String).filter(Boolean):[],
+    prods,cases,expo,contact,video
+  };
+}
+async function loadList(){
+  const res=await fetch('/data/suppliers.json',{cache:'no-store'});
+  if(!res.ok)throw new Error('bad');
+  const data=await res.json();
+  if(!Array.isArray(data))throw new Error('bad');
+  DB.suppliers=data.map(normSupplier).filter(Boolean);
+  DB.failed=false;
+}
+async function retryList(){
+  if(!LIVE){toast('请从网站打开本页后再试');return}
+  try{await loadList()}
+  catch(e){
+    if(!DB.suppliers.length)DB.failed=true;
+    toast('名单暂时打不开');
+  }
+  update();
+}
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const opts=(a,sel,ph)=>(ph?`<option value="">${ph}</option>`:'')+a.map(x=>`<option ${x===sel?'selected':''}>${esc(x)}</option>`).join('');
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2400)}
+function copy(text,msg){const d=()=>toast(msg);try{navigator.clipboard.writeText(text).then(d,d)}catch(e){d()}}
+function opsWechat(){
+  const id=String(CONFIG.WECHAT||'').trim();
+  if(!/^[A-Za-z0-9_-]{1,32}$/.test(id))return '';
+  if(/^OPS_/.test(id)||id.indexOf('wechat_id')>=0)return '';
+  return id;
+}
+function copyWx(){const id=opsWechat(); if(!id)return; copy(id,'已复制微信号 '+id+'，去微信添加')}
+const SVG={
+ close:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ back:'<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
+ share:'<svg viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>'
+};
+function expoCount(s){return (s.expo||[]).reduce((n,x)=>n+(Number(x.year)===NOW?1:0),0)}
+function expoNow(s){return (s.expo||[]).filter(x=>Number(x.year)===NOW).slice(0,3)}
+function expoTag(s){const n=expoCount(s);return n?`<span class="tag ok">${NOW} 参展 ×${n}</span>`:''}
+function srcOf(){
+  let v='';
+  try{v=new URLSearchParams(location.search).get('src')||''}catch(e){v=''}
+  v=String(v).slice(0,80);
+  return v||'direct';
+}
+function vid(){
+  if(memVid)return memVid;
+  let v='';
+  try{v=localStorage.getItem(VID_KEY)||''}catch(e){}
+  if(!/^[A-Za-z0-9_.-]{1,64}$/.test(v)){
+    v=('v'+Date.now().toString(36)+Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_.-]/g,'').slice(0,64);
+    try{localStorage.setItem(VID_KEY,v)}catch(e){}
+  }
+  memVid=v;
+  return v;
+}
+function newSid(){
+  return ('s'+Date.now().toString(36)+Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_.-]/g,'').slice(0,64);
+}
+function sidOf(id){const n=Number(id);return Number.isFinite(n)?n:''}
+
+const state={
+  cat:'',area:'',v:false,expo:false,q:'',page:1,listKey:'',ov:null,direct:false,dd:null,
+  sid:newSid(),sawHome:false,searched:false,done:false,last:'',cur:null,
+  stays:[],noKey:'',ended:false,idle:0,joinOk:false,sending:false,fs:null
+};
+
+function supplierNow(){
+  const o=state.ov;
+  if(o&&(o.kind==='s'||o.kind==='share')&&o.id!=null)return sidOf(o.id);
+  return '';
+}
+function trackEvent(type,step,extra){
+  if(!LIVE||OPS)return;
+  extra=extra||{};
+  queue.push({
+    visitor:vid(),session:state.sid,type,
+    step:step||'',ms:extra.ms||0,
+    supplierId:extra.supplierId!=null&&extra.supplierId!==''?extra.supplierId:'',
+    props:extra.props||{}
+  });
+  clearTimeout(flushTimer);
+  flushTimer=setTimeout(function(){flush(false)},400);
+}
+function flush(sync){
+  clearTimeout(flushTimer);
+  flushTimer=0;
+  if(!queue.length||!LIVE||OPS)return;
+  const body=JSON.stringify({events:queue.splice(0,queue.length)});
+  if(sync&&navigator.sendBeacon){
+    try{
+      if(navigator.sendBeacon('/api/events',new Blob([body],{type:'application/json'})))return;
+    }catch(e){}
+  }
+  try{fetch('/api/events',{method:'POST',headers:{'Content-Type':'application/json'},body,keepalive:true}).catch(function(){})}catch(e){}
+}
+function begin(step){
+  if(state.ended)return;
+  if(state.cur&&state.cur.step===step)return;
+  if(state.cur)end();
+  state.cur={step,t:Date.now()};
+  if(!state.done)state.last=step;
+}
+function end(){
+  if(!state.cur)return;
+  const ms=Date.now()-state.cur.t;
+  const step=state.cur.step;
+  state.cur=null;
+  if(ms>=400){
+    state.stays.push({step,ms});
+    trackEvent('stay',step,{ms,supplierId:supplierNow()});
+  }
+}
+function markDone(type){state.done=true;state.last=type}
+function pathText(){
+  return state.stays.map(s=>{
+    const name=STEP_NAMES[s.step]||s.step;
+    const sec=Math.round(s.ms/1000);
+    return sec?name+' '+sec+' 秒':name;
+  }).join(' → ');
+}
+function finishSession(){
+  if(!LIVE||OPS||state.ended)return;
+  state.ended=true;
+  clearTimeout(state.idle);
+  end();
+  const last=state.last||'home';
+  trackEvent('session_end',last,{props:{last_step:last,path:pathText()}});
+  flush(true);
+}
+function armIdle(){
+  clearTimeout(state.idle);
+  state.idle=setTimeout(function(){
+    if(!LIVE||OPS||state.ended)return;
+    if(state.ov||state.dd||document.visibilityState==='hidden'){armIdle();return}
+    finishSession();
+  },30000);
+}
+function resumeSession(){
+  if(!LIVE||OPS)return;
+  state.sid=newSid();
+  state.ended=false;
+  state.stays=[];
+  state.cur=null;
+  state.done=false;
+  state.last='';
+  state.searched=false;
+  state.noKey='';
+  armIdle();
+  if(!state.ov){
+    begin('home');
+    trackEvent('view','home',{props:{src:srcOf()}});
+    state.sawHome=true;
+    return;
+  }
+  if(state.ov.kind==='s'){
+    begin('hall');
+    trackEvent('open_card','hall',{supplierId:sidOf(state.ov.id),props:{from:'home'}});
+  }else if(state.ov.kind==='share'){
+    begin('share');
+    trackEvent('open_card','share',{supplierId:sidOf(state.ov.id),props:{from:'share'}});
+  }else if(state.ov.kind==='join'){
+    begin(state.joinOk?'join_success':'join');
+  }
+}
+function ensureLive(){
+  if(!booted||document.visibilityState==='hidden')return;
+  if(state.ended)resumeSession();
+  else armIdle();
+}
+function onVis(){
+  if(document.visibilityState==='hidden')finishSession();
+  else resumeSession();
+}
+function onPointer(){
+  if(!booted||document.visibilityState==='hidden')return;
+  if(state.ended)resumeSession();
+  else armIdle();
+}
+
+const PAGE_SIZE=9;
+const hit=(s,q)=>!q||[s.name,s.intro,s.area].concat(s.cats,s.prods.map(p=>p.name+p.spec)).join(' ').toLowerCase().indexOf(q.trim().toLowerCase())>=0;
+function list(ignore){
+  const ig=ignore===true?'cat':ignore;
+  return DB.suppliers.filter(s=>(ig==='cat'||!state.cat||s.cats.includes(state.cat))&&(ig==='area'||!state.area||s.area===state.area)
+    &&(!state.v||s.lv)&&(!state.expo||expoCount(s))&&hit(s,state.q))
+    .sort((a,b)=>b.lv-a.lv||expoCount(b)-expoCount(a)||a.id-b.id);
+}
+const active=()=>!!(state.cat||state.area||state.v||state.expo||state.q.trim());
+function filterKey(){return [state.cat,state.area,state.v?'1':'0',state.expo?'1':'0',state.q.trim()].join('|')}
+function clearAll(){
+  ensureLive();
+  const step=state.dd?'filter':'home';
+  state.cat='';state.area='';state.v=false;state.expo=false;state.q='';
+  const q=$('#q');if(q)q.value='';
+  $('#sbar').classList.remove('has');
+  trackEvent('clear',step);
+  closeDD();
+  update();
+}
+function supMeta(s){
+  const bits=[s.area];
+  if(s.years)bits.push('成立'+s.years+'年');
+  if(s.staff)bits.push(staffRange(s.staff));
+  return bits.join(' · ');
+}
+function supCard(s){
+  return `<div class="card tap" onclick="openOv('s',${s.id})"><div class="row"><h3>${esc(s.name)}</h3>${badge(s)}</div>
+  <div class="cap" style="margin:4px 0 10px">${esc(supMeta(s))}</div>
+  <div>${s.cats.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}${expoTag(s)}</div>
+  <div class="mu" style="color:var(--tx);opacity:.8">${esc(s.intro)}</div></div>`;
+}
+const CHEV='<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>';
+const shortArea=a=>a.replace(/\(.*\)/,'');
+function buildStick(){
+  $('#stick').innerHTML=`<div class="fbar"><button class="ft" data-dd="cat"><span id="t-cat"></span>${CHEV}</button><button class="ft" data-dd="area"><span id="t-area"></span>${CHEV}</button><button class="ft" data-dd="more"><span id="t-more"></span>${CHEV}</button></div>`;
+}
+function countLabel(n){
+  if(!DB.suppliers.length)return DB.failed?'名单暂时打不开':'还没有上架的厂家';
+  return '共 '+n+' 家设备厂';
+}
+function syncStick(l){
+  const set=(id,txt,on)=>{const s=$(id);if(!s)return;s.textContent=txt;s.parentElement.classList.toggle('on',on)};
+  set('#t-cat',state.cat||'设备类型',!!state.cat);
+  set('#t-area',state.area?shortArea(state.area):'地区',!!state.area);
+  const n=(state.v?1:0)+(state.expo?1:0);set('#t-more',n?`筛选 · ${n}`:'筛选',n>0);
+  document.querySelectorAll('.ft').forEach(b=>b.classList.toggle('open',state.dd===b.dataset.dd));
+  $('#count').innerHTML=`<span>${countLabel(l.length)}</span>${active()&&DB.suppliers.length?'<a onclick="clearAll()">清除筛选</a>':''}`;
+}
+function renderDD(){
+  const k=state.dd,bg=$('#ddbg');
+  if(!k){bg.classList.remove('show');bg.innerHTML='';if(!state.ov)document.body.classList.remove('lock');return}
+  bg.style.top=Math.max(0,$('#stick').getBoundingClientRect().bottom)+'px';
+  let body='';
+  if(k==='cat'){
+    const base=list('cat');
+    body=`<div class="dgrid2"><div class="opt ${!state.cat?'on':''}" data-pick="cat" data-v="">全部设备<span class="n">${base.length}</span></div>`
+      +CATS.map(c=>`<div class="opt ${state.cat===c[0]?'on':''}" data-pick="cat" data-v="${c[0]}">${c[0]}<span class="n">${base.filter(s=>s.cats.includes(c[0])).length}</span></div>`).join('')+`</div>`;
+  }else if(k==='area'){
+    const base=list('area');
+    const seen={};
+    base.forEach(s=>{if(s.area)seen[s.area]=(seen[s.area]||0)+1});
+    const names=Object.keys(seen).sort((a,b)=>a.localeCompare(b,'zh-CN'));
+    if(state.area&&names.indexOf(state.area)<0)names.unshift(state.area);
+    body=`<div class="dgrid2"><div class="opt ${!state.area?'on':''}" data-pick="area" data-v="">全部地区<span class="n">${base.length}</span></div>`
+      +names.map(a=>`<div class="opt ${state.area===a?'on':''}" data-pick="area" data-v="${esc(a)}">${esc(shortArea(a))}<span class="n">${seen[a]||0}</span></div>`).join('')+`</div>`;
+  }else{
+    body=`<label class="swrow"><span>仅看认证厂家<span class="cap" style="display:block">工商核验或实地认证</span></span><input type="checkbox" class="swi" data-sw="v" ${state.v?'checked':''}></label>
+      <label class="swrow"><span>${NOW} 年参展</span><input type="checkbox" class="swi" data-sw="expo" ${state.expo?'checked':''}></label>
+      <button class="btn block" data-done="1" style="margin-top:4px">查看 ${list().length} 家</button>`;
+  }
+  bg.innerHTML=`<div class="dd">${body}</div>`;bg.classList.add('show');document.body.classList.add('lock');
+}
+function openDD(k){
+  ensureLive();
+  if(state.dd===k){closeDD();return}
+  if(!state.dd){end();begin('filter')}
+  state.dd=k;
+  trackEvent('dd_open','filter',{props:{key:k}});
+  syncStick(list());
+  renderDD();
+}
+function closeDD(){
+  const was=state.dd;
+  state.dd=null;
+  const bg=$('#ddbg');bg.classList.remove('show');bg.innerHTML='';
+  if(!state.ov)document.body.classList.remove('lock');
+  if(was){end();if(!state.ov)begin('home')}
+  if($('#t-cat'))syncStick(list());
+}
+function measure(){
+  requestAnimationFrame(()=>{
+    const H=window.innerHeight,y=window.scrollY,cards=[...document.querySelectorAll('#sl .card')];
+    const pos=c=>c.getBoundingClientRect();
+    state.fs={full:cards.filter(c=>pos(c).bottom+y<=H).length,part:cards.filter(c=>pos(c).top+y<H).length};
+  });
+}
+function emptyHtml(){
+  if(!DB.suppliers.length&&DB.failed)return '<div class="empty">名单暂时打不开<br><a class="link" onclick="retryList()">重试</a></div>';
+  if(!DB.suppliers.length)return '<div class="empty">还没有上架的厂家<br><span class="cap">上架后会显示在这里</span></div>';
+  return '<div class="empty">没有符合条件的厂家<br><a class="link" onclick="clearAll()">清除筛选</a></div>';
+}
+function pageCount(n){return Math.max(1,Math.ceil(n/PAGE_SIZE)||1)}
+function pagerHtml(n){
+  const pages=pageCount(n);
+  if(n<=PAGE_SIZE)return '';
+  let nums='';
+  for(let i=1;i<=pages;i++)nums+=`<button type="button" class="pg${i===state.page?' on':''}" data-pg="${i}" aria-label="第 ${i} 页"${i===state.page?' aria-current="page"':''}>${i}</button>`;
+  return `<nav class="pager" aria-label="厂家分页"><button type="button" class="pg" data-pg="prev"${state.page<=1?' disabled':''}>上一页</button>${nums}<button type="button" class="pg" data-pg="next"${state.page>=pages?' disabled':''}>下一页</button></nav>`;
+}
+function update(){
+  const l=list();
+  const key=filterKey();
+  if(key!==state.listKey){state.listKey=key;state.page=1}
+  const pages=pageCount(l.length);
+  if(state.page>pages)state.page=pages;
+  if(state.page<1)state.page=1;
+  const slice=l.slice((state.page-1)*PAGE_SIZE,state.page*PAGE_SIZE);
+  syncStick(l);
+  $('#sl').innerHTML=(slice.map(supCard).join('')||emptyHtml())+pagerHtml(l.length);
+  if(state.dd)renderDD();
+  if(DB.suppliers.length&&!l.length){
+    const key=filterKey();
+    if(key!==state.noKey){
+      state.noKey=key;
+      trackEvent('no_result','filter',{props:{cat:state.cat,area:state.area,verified:state.v?'1':'0',expo:state.expo?'1':'0',q_len:state.q.trim().length}});
+    }
+  }else state.noKey='';
+  measure();
+}
+function initHome(){
+  buildStick();
+  $('#q').oninput=e=>{
+    ensureLive();
+    state.q=e.target.value;
+    $('#sbar').classList.toggle('has',!!e.target.value);
+    if(e.target.value&&!state.searched){
+      state.searched=true;
+      trackEvent('search',state.dd?'filter':'home',{props:{q_len:e.target.value.length}});
+    }
+    update();
+  };
+  $('#qx').onclick=()=>{state.q='';$('#q').value='';$('#sbar').classList.remove('has');update();$('#q').focus()};
+  $('#stick').onclick=e=>{const d=e.target.closest('[data-dd]');if(d)openDD(d.dataset.dd)};
+  $('#sl').onclick=e=>{
+    const b=e.target.closest('[data-pg]');
+    if(!b||b.disabled)return;
+    const pages=pageCount(list().length);
+    const v=b.dataset.pg;
+    let next=v==='prev'?state.page-1:v==='next'?state.page+1:Number(v);
+    if(!Number.isFinite(next)||next<1||next>pages||next===state.page)return;
+    state.page=next;
+    update();
+    const stick=$('#stick'),count=$('#count');
+    if(stick&&count)window.scrollTo(0,Math.max(0,count.getBoundingClientRect().top+window.scrollY-stick.offsetHeight));
+  };
+  $('#ddbg').onclick=e=>{
+    if(e.target.id==='ddbg'){closeDD();return}
+    const p=e.target.closest('[data-pick]');
+    if(p){
+      state[p.dataset.pick]=p.dataset.v;
+      trackEvent('tap_filter','filter',{props:{key:p.dataset.pick,value:p.dataset.v||''}});
+      closeDD();update();return;
+    }
+    if(e.target.closest('[data-done]'))closeDD();
+  };
+  $('#ddbg').onchange=e=>{
+    const s=e.target.dataset&&e.target.dataset.sw;
+    if(!s)return;
+    state[s]=e.target.checked;
+    trackEvent('tap_filter','filter',{props:{key:s,value:e.target.checked?'1':'0'}});
+    update();
+  };
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDD()});
+  window.addEventListener('resize',()=>{measure();if(hallSync)hallSync()});
+  update();
+}
+
+const SRC={self:['厂家承诺',''],prov:['厂家提供',''],plat:['平台核验','p']};
+const srcTag=k=>`<span class="src ${SRC[k][1]}">${SRC[k][0]}</span>`;
+const secH=(t,k)=>`<div class="sech"><h2 class="sec">${t}</h2>${srcTag(k)}</div>`;
+function dealBlock(s){
+  const d=s.dl||{};
+  const items=[['标准交期',d.lead],['质保期',d.warranty],['售后响应',d.resp],['试机 / 打样',d.trial]].filter(x=>x[1]);
+  const rows=[['付款方式',d.pay],['安装调试',d.install]].filter(x=>x[1]);
+  const ser=(s.ser||[]).filter(Boolean);
+  if(!items.length&&!rows.length&&!ser.length)return '';
+  return `<div data-step="hall_delivery">${secH('交付与售后','self')}<div class="card" style="padding:16px">
+  ${items.length?`<div class="dgrid">${items.map(x=>`<div><span>${x[0]}</span><b${x[1]==='需咨询'?' style="color:var(--mu);font-weight:500"':''}>${esc(x[1])}</b></div>`).join('')}${items.length%2?'<div></div>':''}</div>`:''}
+  ${rows.length?`<dl class="dl"${items.length?' style="margin-top:14px"':''}>${rows.map(x=>`<dt>${x[0]}</dt><dd>${esc(x[1])}</dd>`).join('')}</dl>`:''}
+  ${ser.length?`<div style="margin-top:12px">${ser.map(c=>`<span class="tag">${esc(c)}</span>`).join('')}</div>`:''}
+  <p class="cap" style="margin:8px 0 0">以上为厂家承诺，具体以合同为准，非平台担保。</p></div></div>`;
+}
+function videoBlock(s){
+  const v=s.video;
+  if(!v||!v.url)return '';
+  return `<div data-step="hall_video">${secH('实拍视频','prov')}<div class="vid"><video controls playsinline preload="metadata" src="${esc(v.url)}"></video></div></div>`;
+}
+function caseBlock(s){
+  const cs=(s.cases||[]).slice(0,3);
+  if(!cs.length)return '';
+  const cb=cs.some(c=>c.cb);
+  return `<div data-step="hall_case">${secH('已登记案例','prov')}<div class="card" style="padding:16px 20px">${cs.map(c=>`<div class="erow"><div><b style="font-weight:500">${esc(c.t)}</b>${c.yrs?`<div class="mu">已运行 ${esc(c.yrs)} 年</div>`:''}</div>${c.cb?'<span class="tag ok">可回访</span>':''}</div>`).join('')}
+  ${cb?'<p class="cap" style="margin:10px 0 0">标「可回访」表示客户同意接受买家核实。</p>':''}</div></div>`;
+}
+function expoBlock(s){
+  const e=(s.expo||[]).slice(0,3);
+  if(!e.length)return '';
+  const cur=expoNow(s);
+  return `<div data-step="hall_expo">${secH(cur.length?NOW+' 参展情况':'往届参展',s.lv?'plat':'prov')}
+  <div class="card" style="padding:16px 20px">${e.map(x=>`<div class="erow"><div><b>${esc(x.name)}</b><div class="mu">${x.year!==''?esc(x.year)+'年':''}${x.booth?' · 展位 '+esc(x.booth):''}</div></div>${Number(x.year)===NOW?'<span class="tag ok">今年</span>':'<span class="tag">往届</span>'}</div>`).join('')}
+  <p class="cap" style="margin:10px 0 0">${s.lv?'平台已对照展会参展商名单核实。':'展会信息由厂家提供，暂未核实。'}</p></div></div>`;
+}
+function contactBlock(s){
+  const c=s.contact;
+  if(!c)return '';
+  const phone=String(c.phone||'').replace(/[^\d+]/g,'');
+  const rows=[];
+  if(c.person)rows.push(`<div class="crow"><span class="mu">联系人</span><b>${esc(c.person)}</b></div>`);
+  if(phone)rows.push(`<div class="crow"><span class="mu">电话</span><a class="v" href="tel:${esc(phone)}" onclick="onCall(${s.id})">${esc(c.phone)}</a></div>`);
+  if(c.wechat)rows.push(`<div class="crow"><span class="mu">微信</span><a class="v" onclick="onWechat(${s.id})">${esc(c.wechat)}　复制</a></div>`);
+  if(!rows.length)return '';
+  return `<div data-step="hall_contact"><div class="sech"><h2 class="sec">联系方式</h2><span class="src">厂家提供</span></div><div class="card" style="padding:16px 20px">${rows.join('')}</div></div>`;
+}
+function prodBlock(s){
+  const ps=(s.prods||[]).slice(0,3);
+  if(!ps.length)return '';
+  const ico=ICON[s.cats[0]]||'⚙️';
+  return `<div data-step="hall_product">${secH('主营产品','prov')}<div class="card">${ps.map(p=>`<div class="prod"><div class="ico">${ico}</div><div><b>${esc(p.name)}</b><div class="mu">${esc(p.spec)}</div></div></div>`).join('')}</div></div>`;
+}
+function hallActions(s){
+  if(!s.contact)return '';
+  const phone=String(s.contact.phone||'').replace(/[^\d+]/g,'');
+  const bits=[];
+  if(phone)bits.push(`<a class="btn sec2" href="tel:${esc(phone)}" onclick="onCall(${s.id})">拨打电话</a>`);
+  if(s.contact.wechat)bits.push(`<a class="btn wx" onclick="onWechat(${s.id})">复制微信号</a>`);
+  return bits.join('');
+}
+function onCall(id){
+  trackEvent('contact_call','hall_contact',{supplierId:sidOf(id)});
+  markDone('contact_call');
+}
+function onWechat(id){
+  const s=DB.suppliers.find(x=>x.id===id);
+  if(!s||!s.contact||!s.contact.wechat)return;
+  copy(s.contact.wechat,'已复制微信号，去微信添加');
+  trackEvent('contact_wechat','hall_contact',{supplierId:sidOf(id)});
+  markDone('contact_wechat');
+}
+
+function parseHash(){
+  const h=location.hash.replace(/^#/,'');
+  if(!h)return null;
+  const i=h.indexOf('/');
+  const k=i<0?h:h.slice(0,i);
+  const a=i<0?'':h.slice(i+1);
+  if(k==='join')return {kind:'join'};
+  if(k==='s'||k==='share'){
+    const id=Number(a);
+    return {kind:k,id:Number.isFinite(id)?id:null};
+  }
+  return null;
+}
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+function onHash(){
+  const o=parseHash();
+  if(same(o,state.ov))return;
+  ensureLive();
+  end();
+  state.ov=o;
+  if(!o){showHome();renderOv();return}
+  if(o.kind==='s')begin('hall');
+  else if(o.kind==='share')begin('share');
+  else if(o.kind==='join')begin('join');
+  renderOv();
+}
+function showHome(){
+  if(!state.sawHome){
+    state.sawHome=true;
+    begin('home');
+    trackEvent('view','home',{props:{src:srcOf()}});
+    setTimeout(()=>{measure();trackEvent('first_screen','home',{props:{full:(state.fs&&state.fs.full)||0,part:(state.fs&&state.fs.part)||0}})},300);
+  }else begin('home');
+}
+function openOv(kind,id){
+  if(!booted)return;
+  ensureLive();
+  closeDD();
+  if(kind==='s'){
+    end();
+    begin('hall');
+    trackEvent('open_card','hall',{supplierId:sidOf(id),props:{from:'home'}});
+  }else if(kind==='share'){
+    end();
+    begin('share');
+    trackEvent('share_open','share',{supplierId:sidOf(id)});
+  }else if(kind==='join'){
+    end();
+    begin('join');
+    state.joinOk=false;
+    trackEvent('join_click','join');
+  }
+  state.ov=id!=null?{kind,id}:{kind};
+  renderOv();
+  const next=kind+(id!=null?'/'+id:'');
+  if(location.hash.replace(/^#/,'')!==next){try{location.hash=next}catch(e){}}
+}
+function closeOv(){
+  if(!booted)return;
+  ensureLive();
+  if(state.direct){
+    state.direct=false;
+    end();
+    state.ov=null;
+    try{history.replaceState(null,'',location.pathname+location.search)}catch(e){try{location.hash=''}catch(_){}}
+    showHome();
+    renderOv();
+    return;
+  }
+  if(location.hash.replace(/^#/,'')){history.back();return}
+  end();
+  state.ov=null;
+  showHome();
+  renderOv();
+}
+function sheet(title,left,right,body,actions){
+  return `<div class="sheet-full" role="dialog" aria-label="${esc(title)}"><div class="grab"></div>
+   <div class="stop">${left}<span class="st">${esc(title)}</span>${right||'<span style="width:44px"></span>'}</div>
+   <div class="sbody" id="sbody">${body}</div>${actions?`<div class="sact">${actions}</div>`:''}</div>`;
+}
+const closeBtn=`<button class="ib" onclick="closeOv()" aria-label="关闭">${SVG.close}</button>`;
+function missingSheet(title){
+  document.title='紧固件设备通 - 设备厂家';
+  return sheet(title,closeBtn,'','<div class="empty">这家展厅还没有上架</div>','');
+}
+function hallVisible(el){
+  const root=document.getElementById('sbody');
+  if(!root)return false;
+  const r=el.getBoundingClientRect();
+  const b=root.getBoundingClientRect();
+  const top=Math.max(r.top,b.top,0);
+  const bot=Math.min(r.bottom,b.bottom,window.innerHeight);
+  const vis=Math.max(0,bot-top);
+  const h=r.height||0;
+  if(!h)return false;
+  return vis/h>=0.5||vis>=window.innerHeight*0.5;
+}
+function bindHall(){
+  hallSync=null;
+  const body=document.getElementById('sbody');
+  if(!body)return;
+  const nodes=[].slice.call(body.querySelectorAll('[data-step]'));
+  if(!nodes.length)return;
+  const sync=function(){
+    const cur=state.cur&&state.cur.step;
+    if(cur&&cur.indexOf('hall_')===0){
+      const el=body.querySelector('[data-step="'+cur+'"]');
+      if(el&&hallVisible(el))return;
+    }
+    let best=null,bestTop=Infinity;
+    nodes.forEach(el=>{
+      if(!hallVisible(el))return;
+      const top=el.getBoundingClientRect().top;
+      if(top<bestTop){bestTop=top;best=el.getAttribute('data-step')}
+    });
+    const step=best||'hall';
+    if(!state.cur||state.cur.step!==step){end();begin(step)}
+  };
+  hallSync=sync;
+  body.addEventListener('scroll',sync,{passive:true});
+  sync();
+}
+function renderOv(){
+  hallSync=null;
+  const o=state.ov,el=$('#ov');
+  if(!o){el.classList.remove('show');el.innerHTML='';document.body.classList.remove('lock');document.title='紧固件设备通 - 设备厂家';return}
+  let html='';
+  if(o.kind==='s'||o.kind==='share'){
+    const s=o.id!=null?DB.suppliers.find(x=>x.id===o.id):null;
+    if(!s){
+      html=missingSheet(o.kind==='share'?'分享展厅':'设备厂展厅');
+    }else if(o.kind==='s'){
+      document.title=s.name+' | '+CONFIG.SITE;
+      const st=[];
+      if(s.years)st.push([String(NOW-s.years),'成立年份']);
+      if(s.staff)st.push([staffRange(s.staff),'人数']);
+      if(s.cases.length)st.push([Math.min(3,s.cases.length)+'个','已登记案例']);
+      const stats=st.length?`<div class="stats" style="grid-template-columns:repeat(${st.length},1fr)">${st.map(x=>`<div><b>${esc(x[0])}</b><span>${x[1]}</span></div>`).join('')}</div>`:'';
+      const body=`<div class="sh">${badge(s)}${s.lv&&s.vat?`<span class="cap" style="margin-left:6px">最近核验 ${esc(s.vat)}</span>`:''}${s.lv?'':'<span class="tag">未经平台核验</span>'}
+        <h1>${esc(s.name)}</h1><div class="cap">${esc(s.area)}</div>
+        <p class="lead" style="font-size:16px;color:var(--tx);opacity:.8">${esc(s.intro)}</p></div>
+        ${stats}
+        ${s.lv?'<p class="cap" style="margin:0 4px">成立年份、参保人数来自工商公示信息。</p>':''}
+        ${dealBlock(s)}${videoBlock(s)}${prodBlock(s)}${caseBlock(s)}${expoBlock(s)}${contactBlock(s)}`;
+      html=sheet('设备厂展厅',closeBtn,`<button class="ib" onclick="openOv('share',${s.id})" aria-label="分享展厅">${SVG.share}</button>`,body,hallActions(s));
+    }else{
+      document.title='分享展厅 | '+CONFIG.SITE;
+      const now=expoNow(s);
+      const body=`<p class="mu" style="margin:0 4px 16px">把展厅发给朋友，让更多紧固件厂看到。</p>
+       <div class="poster"><div class="pb">${esc(CONFIG.SITE)} · 设备展厅</div><h2>${esc(s.name)}</h2>${badge(s)}${expoTag(s)}
+        <p class="pi">${esc(s.intro)}</p>
+        <div class="pl">${s.prods.slice(0,3).map(p=>`<div>▪ <b>${esc(p.name)}</b> <span class="mu">${esc(p.spec)}</span></div>`).join('')}</div>
+        ${now.length?`<p class="mu" style="margin:12px 0 0">${NOW}年参展：${now.map(x=>esc(x.name)+(x.booth?' '+esc(x.booth):'')).join('、')}</p>`:''}
+        ${shareUrl(s.id)?`<div class="pq"><div class="qr" id="qr"></div><div><b>扫码查看完整展厅</b><div class="cap" style="margin-top:4px;word-break:break-all">${esc(shareUrl(s.id))}</div></div></div>`
+          :`<div class="pq"><div class="qr" style="display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;line-height:1.5;color:#86868b">小程序码<br>上线后生成</div><div><b>扫码查看完整展厅</b><div class="cap" style="margin-top:4px">上线后这里显示小程序码</div></div></div>`}</div>
+       <div class="sech"><h2 class="sec" style="font-size:18px">转发文案</h2></div>
+       <div class="card"><textarea id="stx" readonly rows="6">${esc(shareText(s))}</textarea><a class="btn sec2 block" onclick="copyShareText(${s.id})">复制文案</a></div>
+       <p class="cap" style="text-align:center">也可以直接截图海报，发朋友圈或微信群。</p>`;
+      html=sheet('分享展厅',`<button class="ib" onclick="closeOv()" aria-label="返回">${SVG.back}</button>`,'',body,
+        `<a class="btn sec2" onclick="copyLink(${s.id})">复制链接</a><a class="btn" onclick="doShare(${s.id})">分享给朋友</a>`);
+    }
+  }else if(o.kind==='join'){
+    document.title='免费入驻 | '+CONFIG.SITE;
+    html=sheet('设备厂免费入驻',closeBtn,'',joinBody(),'');
+  }
+  el.innerHTML=html;el.classList.add('show');document.body.classList.add('lock');
+  if(o.kind==='s')bindHall();
+  if(o.kind==='share'){
+    const s=o.id!=null?DB.suppliers.find(x=>x.id===o.id):null;
+    const q=$('#qr');
+    const link=s?shareUrl(s.id):'';
+    if(q&&link&&window.QRCode){try{new QRCode(q,{text:link,width:104,height:104,colorDark:'#262626',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M})}catch(e){q.style.display='none'}}
+    else if(q)q.style.display='none';
+  }
+  if(o.kind==='join')bindJoin();
+}
+
+const shareBase=()=>{const set=CONFIG.SITE_URL&&!/^OPS_/.test(String(CONFIG.SITE_URL))?CONFIG.SITE_URL:''; return ((set||(/^https?:$/.test(location.protocol)?location.href.split('#')[0]:'')).replace(/#.*$/,''));};
+const shareUrl=id=>shareBase()?shareBase()+'#s/'+id:'';
+function shareText(s){
+  const now=expoNow(s).map(x=>x.name+(x.booth?'（'+x.booth+'）':''));
+  const names=s.prods.slice(0,3).map(p=>p.name).filter(Boolean).join('、');
+  return `【${s.name}】\n${s.intro}`+(names?`\n主营：${names}`:'')+(s.dl&&s.dl.lead?`\n交期：${s.dl.lead}　质保：${s.dl.warranty||''}`:'')+(now.length?`\n${NOW}年参展：${now.join('、')}`:'')+(shareUrl(s.id)?`\n展厅：${shareUrl(s.id)}`:'');
+}
+function copyLink(id){
+  const u=shareUrl(id);
+  if(!u)return toast('上线后才有可分享的链接');
+  copy(u,'链接已复制，可发给朋友');
+  trackEvent('share_copy_link','share',{supplierId:sidOf(id)});
+}
+function copyShareText(id){
+  const s=DB.suppliers.find(x=>x.id===id);
+  if(!s)return;
+  copy(shareText(s),'转发文案已复制，粘贴到微信即可');
+  trackEvent('share_copy_text','share',{supplierId:sidOf(id)});
+}
+function doShare(id){
+  const s=DB.suppliers.find(x=>x.id===id);
+  if(!s)return;
+  if(navigator.share){
+    navigator.share({title:s.name,text:shareText(s),url:shareUrl(id)||undefined}).then(function(){
+      trackEvent('share_native','share',{supplierId:sidOf(id),props:{ok:true}});
+    }).catch(function(){
+      trackEvent('share_native','share',{supplierId:sidOf(id),props:{ok:false}});
+    });
+  }else{
+    copy(shareText(s),'转发文案已复制，粘贴到微信即可');
+    trackEvent('share_copy_text','share',{supplierId:sidOf(id)});
+  }
+}
+
+const F=(l,inner,req)=>`<div class="field"><label>${l}${req?' <i>*</i>':''}</label>${inner}</div>`;
+function joinBody(){return `<p class="mu" style="margin:0 4px">免费入驻，提交后我们核验并生成您的展厅，24 小时内联系您。</p>
+ <form id="jf">
+  <div class="gh">公司信息</div><div class="group">
+   ${F('公司名称','<input name="company" required autocomplete="organization">',1)}
+   ${F('主营设备类型',`<select name="cat" required>${opts(CATS.map(c=>c[0]),'','请选择')}</select>`,1)}
+   ${F('所在地','<input name="area" required maxlength="8" placeholder="如浙江宁波、广东佛山" pattern="[一-龥]{2,8}" title="填写省和城市，如浙江宁波">',1)}
+   ${F('公司简介','<textarea name="intro" rows="3" required placeholder="一两句话：做什么、服务谁"></textarea>',1)}
+  </div>
+  <div class="gh">主营产品 · 最多 3 个，写「名称｜一句话参数」</div><div class="group">
+   ${F('产品 1','<input name="prod1" required placeholder="如：多工位冷镦机｜M3-M16，80-250件/分钟">',1)}
+   ${F('产品 2','<input name="prod2">')}
+   ${F('产品 3','<input name="prod3">')}
+  </div>
+  <div class="gh">联系方式（将在展厅公开展示）</div><div class="group">
+   ${F('联系人','<input name="person" required autocomplete="name">',1)}
+   ${F('电话','<input name="phone" type="tel" required autocomplete="tel">',1)}
+   ${F('微信号 <span style="color:#b8b8bd">选填</span>','<input name="wechat">')}
+  </div>
+  <details class="more"><summary>更多信息 · 选填，信息越全展厅越可信</summary><div class="group">
+   ${F('成立年份 / 人数','<input name="scale" placeholder="如：2010年成立，50人">')}
+   ${F('代表案例 · 最多3条','<textarea name="cases" rows="2" placeholder="真实案例：设备、行业、台数（需可核实）"></textarea>')}
+   ${F('参展情况 · 最多3条','<textarea name="expo" rows="3" placeholder="每行一条：展会名称｜年份｜展位号&#10;如：上海紧固件展｜2026｜A12"></textarea>')}
+   ${F('标准交期','<input name="lead" placeholder="如：标准机30-45天，非标60-90天">')}
+   ${F('质保期','<input name="warranty" placeholder="如：整机12个月">')}
+   ${F('售后响应','<input name="resp" placeholder="如：远程2小时，上门48小时">')}
+  </div></details>
+  <label class="agree"><input type="checkbox" name="consent" required><span>我同意在展厅公开展示以上联系方式，并确认所填信息真实。</span></label>
+  <div class="submit"><button class="btn block">提交入驻</button></div>
+ </form>`}
+function bindJoin(){
+  const form=$('#jf');
+  if(!form)return;
+  form.onsubmit=async e=>{
+    e.preventDefault();
+    if(!LIVE){toast('请从网站打开本页后再提交');return}
+    if(state.sending)return;
+    state.sending=true;
+    const btn=form.querySelector('button');
+    if(btn)btn.disabled=true;
+    const d=Object.fromEntries(new FormData(form));
+    try{
+      const res=await fetch('/api/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+      let json={};
+      try{json=await res.json()}catch(_){}
+      if(!res.ok||!json.ok){
+        toast((json&&json.error)||'提交失败，请稍后再试，或直接加运营微信');
+        if(btn)btn.disabled=false;
+        return;
+      }
+      end();
+      markDone('join_submit');
+      trackEvent('join_submit','join',{props:{lead_id:String(json.id||'')}});
+      begin('join_success');
+      state.joinOk=true;
+      const box=$('#sbody');
+      if(box){
+        const wx=opsWechat();
+        const wxBtn=wx?`<a class="btn wx block" onclick="copyWx()">复制运营微信 ${esc(wx)}</a>`:'';
+        box.innerHTML=`<div class="ok-box"><svg class="check" viewBox="0 0 88 88"><circle cx="44" cy="44" r="40"/><path d="M27 46l12 12 22-26"/></svg>
+          <h1>提交成功</h1><p class="lead" style="margin-bottom:32px">我们会在 24 小时内联系您，<br>核验后展厅上线。</p>
+          ${wxBtn}
+          <button class="link" onclick="closeOv()" style="margin-top:12px">完成</button></div>`;
+        box.scrollTop=0;
+      }
+    }catch(err){
+      toast('提交失败，请稍后再试，或直接加运营微信');
+      if(btn)btn.disabled=false;
+    }finally{state.sending=false}
+  };
+}
+
+async function boot(){
+  if(LIVE){
+    try{await loadList()}
+    catch(e){DB.failed=true;DB.suppliers=[]}
+  }
+  booted=true;
+  initHome();
+  const o=parseHash();
+  state.ov=o;
+  if(o){
+    state.direct=true;
+    if(o.kind==='s'||o.kind==='share'){
+      begin(o.kind==='share'?'share':'hall');
+      trackEvent('open_card',o.kind==='share'?'share':'hall',{supplierId:sidOf(o.id),props:{from:'share'}});
+      if(o.kind==='share')trackEvent('share_open','share',{supplierId:sidOf(o.id)});
+    }else if(o.kind==='join'){
+      begin('join');
+      trackEvent('join_click','join');
+    }
+    renderOv();
+  }else{
+    begin('home');
+    trackEvent('view','home',{props:{src:srcOf()}});
+    state.sawHome=true;
+    setTimeout(()=>{measure();trackEvent('first_screen','home',{props:{full:(state.fs&&state.fs.full)||0,part:(state.fs&&state.fs.part)||0}})},300);
+  }
+  window.addEventListener('hashchange',onHash);
+  document.addEventListener('visibilitychange',onVis);
+  window.addEventListener('pagehide',finishSession);
+  document.addEventListener('pointerdown',onPointer);
+  armIdle();
+}
+boot();
+</script>
+</body>
+</html>

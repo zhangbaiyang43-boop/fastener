@@ -1,0 +1,191 @@
+{
+  "brand": "Fastener Machinery",
+  "home": {
+    "title": "Fastener Machinery | Chinese cold heading, thread rolling, and sorting machines",
+    "description": "Quote Chinese cold heading, thread rolling, and fastener sorting machines. We reply in English within one business day. The factory does not get your email first.",
+    "h1": "Cold heading, thread rolling, and sorting machines from China.",
+    "lede": "Send a quote request. We reply in English within one business day."
+  },
+  "steps": [
+    {"title": "Send", "text": "You describe the part, the size range, and the volume. The request stops with us."},
+    {"title": "Review", "text": "We read it and ask the factory in Chinese whether they can quote the delivery time and the price."},
+    {"title": "Reply", "text": "You get the answer in English. A direct introduction happens only when you want one."}
+  ],
+  "categories": [
+    {
+      "slug": "cold-heading",
+      "nav": "Cold heading",
+      "title": "Cold Heading Machine Manufacturers in China | Fastener Machinery",
+      "description": "Cold heading and cold forming machines from Chinese factories. See listed makers and send a quote request. We reply in English within one business day.",
+      "h1": "Cold heading machine manufacturers in China",
+      "lede": "Multi-station headers and nut formers for bolts, screws, rivets, and special parts.",
+      "paragraphs": [
+        "Cold heading forms a fastener head from wire or rod at room temperature. A multi-station machine cuts off the blank and forms it in several dies during one cycle. US plants use these machines for bolts, screws, rivets, and parts that are awkward to machine from bar.",
+        "The factories below build cold heading or cold forming machines. Each listing uses the factory's own public pages. This site has not visited the plants, and the listings are not yet verified.",
+        "A useful quote request names the part, the wire diameter, the head shape, the length, and the steel grade if you know it. Say whether you need a bolt header or a nut former. Output rates and cut-off sizes appear only when the factory page states them."
+      ],
+      "faq": [
+        {
+          "q": "What should I include?",
+          "a": "The part or a short description, diameter, length, material if you know it, and how many pieces you expect to run."
+        },
+        {
+          "q": "Will the factory call me?",
+          "a": "No. The request comes to this site. We reply in English. The factory does not receive your email until you ask for a direct introduction."
+        },
+        {
+          "q": "Who sells the machine?",
+          "a": "The factory does. We introduce the request and pass the reply. The contract is between you and the factory."
+        }
+      ]
+    },
+    {
+      "slug": "thread-rolling",
+      "nav": "Thread rolling",
+      "title": "Thread Rolling Machine Manufacturers in China | Fastener Machinery",
+      "description": "Flat-die thread rollers and cylindrical-die machines from Chinese factories. Send a quote request. We reply in English within one business day.",
+      "h1": "Thread rolling machine manufacturers in China",
+      "lede": "Flat-die thread rollers and cylindrical-die machines for bolts, screws, and studs.",
+      "paragraphs": [
+        "Thread rolling forms a thread by pressing a blank between dies. Fastener plants usually roll the thread after heading. Flat-die machines are the common bolt and screw rollers. Cylindrical-die machines, often called thread rollers in the narrower sense, roll longer threads and studs.",
+        "The factories below say they build one of these machines. Diameter ranges are copied from their pages. Where a page gives a predecessor workshop instead of a founding year, the listing says so and does not turn that year into an age.",
+        "Tell the factory the blank diameter, the thread form, the length under the head, and whether the blank is already headed. A drawing is enough when you have one."
+      ],
+      "faq": [
+        {
+          "q": "Which diameter should I send?",
+          "a": "The blank diameter before rolling, plus the finished thread size if you already know it."
+        },
+        {
+          "q": "Do these pages show prices?",
+          "a": "No. You send a request, we ask the factory, and the price comes back through us."
+        },
+        {
+          "q": "Can I write in English?",
+          "a": "Yes. Write the request in English. We talk to the factory in Chinese and reply to you in English."
+        }
+      ]
+    },
+    {
+      "slug": "sorting",
+      "nav": "Sorting",
+      "title": "Fastener Sorting Machine Manufacturers in China | Fastener Machinery",
+      "description": "Optical sorting machines for screws, nuts, and cold-formed parts from Chinese factories. Accuracy and speed are shown only when the factory states them.",
+      "h1": "Fastener sorting machine manufacturers in China",
+      "lede": "Optical sorting for screws, nuts, and other cold-formed parts.",
+      "paragraphs": [
+        "An optical sorting machine photographs screws, nuts, or cold-formed parts and removes pieces that are the wrong size or missing a feature. Plants use it when a visual check at the end of the line is too slow or too uneven.",
+        "Speed and accuracy on these pages are the figures the factory published. They are not a test run by this site. A warranty is mentioned only when the factory page states one.",
+        "A useful request names the part, the diameter and length, the defects you care about, and the pieces per minute you need. If the part must stand up for a side camera, say so."
+      ],
+      "faq": [
+        {
+          "q": "What defects can I ask about?",
+          "a": "Name them: mixed sizes, short parts, damaged threads, missing drive recesses, or cracks. The factory can say which of those its machine looks for."
+        },
+        {
+          "q": "Are the speeds measured by this site?",
+          "a": "No. A speed or an accuracy figure is shown only when the factory's own page states it."
+        },
+        {
+          "q": "How does a quote come back?",
+          "a": "You write to this site. We ask the factory and reply in English within one business day."
+        }
+      ]
+    }
+  ],
+  "makers": [
+    {
+      "slug": "sijin",
+      "supplierId": 1,
+      "legalName": "思进智能成形装备股份有限公司",
+      "enName": "SIJIN INTELLIGENT FORMING MACHINERY CO., LTD.",
+      "nameNote": "Registered English name.",
+      "category": "cold-heading",
+      "city": "Ningbo, Zhejiang, China",
+      "address": "699 Jinghua Road, Ningbo National Hi-Tech Zone, Ningbo, Zhejiang, China",
+      "intro": "Makes multi-station high-speed automatic cold forming machines. The factory's site lists the SJBF, SJBP, and SJNF series. Headquarters: 699 Jinghua Road, Ningbo National Hi-Tech Zone.",
+      "products": [
+        {"name": "SJBF series multi-station automatic cold forming machines", "spec": ""},
+        {"name": "SJBP series multi-station automatic cold forming machines for parts", "spec": ""},
+        {"name": "SJNF series multi-station automatic cold forming machines", "spec": ""}
+      ]
+    },
+    {
+      "slug": "yiwen",
+      "supplierId": 2,
+      "legalName": "阳江市益稳机械有限公司",
+      "enName": "Yangjiang Yiwen Machinery Co., Ltd.",
+      "nameNote": "English name rendered by this site from the Chinese legal name.",
+      "category": "cold-heading",
+      "city": "Yangjiang, Guangdong, China",
+      "address": "B10-2, Yinling Science and Technology Industrial Park, Jiangcheng District, Yangjiang, Guangdong, China",
+      "intro": "Builds screw forming machines. The factory's site says more than 80 people work there, and that the same pages also list high-speed thread rollers. Address: B10-2, Yinling Science and Technology Industrial Park, Jiangcheng District, Yangjiang.",
+      "products": [
+        {"name": "3-die 6-blow header", "spec": "Model 3615, stated cut-off 8 mm"},
+        {"name": "4-die 8-blow multi-station cold header", "spec": "Model 3625, stated cut-off 14 mm"}
+      ]
+    },
+    {
+      "slug": "songlong",
+      "supplierId": 5,
+      "legalName": "浙江松龙机械科技有限公司",
+      "enName": "Zhejiang Songlong Machinery Technology Co., Ltd.",
+      "nameNote": "English name rendered by this site from the Chinese legal name.",
+      "category": "thread-rolling",
+      "city": "Taishun, Wenzhou, Zhejiang, China",
+      "address": "Yuehu Industrial Zone, Taishun County, Wenzhou, Zhejiang, China",
+      "intro": "Builds thread rolling machines. The factory's site says the models cover M4 through M36. It names a predecessor workshop in Longwan, Wenzhou, from 1992, which is not the same as a founding year for the current company. Current address: Yuehu Industrial Zone, Taishun County, Wenzhou.",
+      "products": [
+        {"name": "Standard thread rolling machines", "spec": "Stated range M4 through M36"},
+        {"name": "Semi-enclosed thread rolling machines", "spec": ""},
+        {"name": "Heavy 3-shaft thread rolling machines", "spec": "Stated range M16 through M36"}
+      ]
+    },
+    {
+      "slug": "xinggong",
+      "supplierId": 48,
+      "legalName": "河北邢工机械制造有限公司",
+      "enName": "Hebei Xinggong Machinery Manufacturing Co., Ltd.",
+      "nameNote": "English name rendered by this site from the Chinese legal name.",
+      "category": "thread-rolling",
+      "city": "Xingtai, Hebei, China",
+      "address": "Xingjiawan Industrial Zone, Ren County, Xingtai, Hebei, China",
+      "intro": "Builds thread rolling machines. The factory's site says the company was established in 1984. Address: Xingjiawan Industrial Zone, Ren County, Xingtai, Hebei.",
+      "products": [
+        {"name": "Z28-63 thread rolling machine", "spec": ""},
+        {"name": "Z28-80 thread rolling machine", "spec": ""},
+        {"name": "Z28-150 thread rolling machine", "spec": ""}
+      ]
+    },
+    {
+      "slug": "westem",
+      "supplierId": 12,
+      "legalName": "深圳威斯特姆智能技术有限公司",
+      "enName": "Shenzhen Westem Intelligent Technology Co., Ltd.",
+      "nameNote": "English name rendered by this site from the Chinese legal name.",
+      "category": "sorting",
+      "city": "Shenzhen, Guangdong, China",
+      "address": "Floors 3 and 4, Block A, Building 1, Xinpotou Industrial Zone, Xinqiang Community, Xinhu Subdistrict, Guangming District, Shenzhen, Guangdong, China",
+      "intro": "Builds optical sorting machines for screws and nuts. The factory's site states a one-year warranty and free replacement of machine parts. Address: Floors 3 and 4, Block A, Building 1, Xinpotou Industrial Zone, Guangming District, Shenzhen.",
+      "products": [
+        {"name": "Screw optical sorting machine", "spec": "Stated accuracy plus or minus 0.01 mm. Stated speed 100 to 900 pieces per minute."},
+        {"name": "Nut inspection machine", "spec": ""}
+      ]
+    },
+    {
+      "slug": "gaozhen",
+      "supplierId": 13,
+      "legalName": "广东高臻智能装备有限公司",
+      "enName": "Guangdong Gaozhen Intelligent Equipment Co., Ltd.",
+      "nameNote": "English name rendered by this site from the Chinese legal name.",
+      "category": "sorting",
+      "city": "Dongguan, Guangdong, China",
+      "address": "Buildings A and B, No. 5 Dayuan Street, Yaole Village, Liaobu Town, Dongguan, Guangdong, China",
+      "intro": "Builds vision inspection equipment. The listed product page describes an optical sorting machine for hex-socket fastener screws, and the factory's site states a one-year warranty. Address: Buildings A and B, No. 5 Dayuan Street, Yaole Village, Liaobu Town, Dongguan.",
+      "products": [
+        {"name": "Optical sorting machine for hex-socket screws", "spec": "Stated speed 300 to 1,200 pieces per minute."}
+      ]
+    }
+  ]
+}

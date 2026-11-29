@@ -1,0 +1,13 @@
+[Unit]
+Description=Fastener Machinery
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/jiqi
+EnvironmentFile=/etc/jiqi.env
+ExecStart=/usr/bin/node server/server.js
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
